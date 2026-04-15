@@ -1,0 +1,52 @@
+/* RESET DEFAULT STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY STYLE */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+  line-height: 1.5;
+}
+
+/* REMOVE DEFAULT LINK STYLE */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* BUTTON RESET */
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+/* INPUT RESET */
+input {
+  outline: none;
+  font-family: inherit;
+}
+
+/* SCROLLBAR (MODERN LOOK) */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a78bfa;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* CENTER ROOT APP */
+#root {
+  min-height: 100vh;
+}
